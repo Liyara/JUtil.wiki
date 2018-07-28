@@ -161,7 +161,7 @@ Queue<size_t> findAll(const ValueType &value) const
 
 
 ```c++
-Queue<T>     reverse() const
+Type         reverse() const
 ```
 <details>
 
@@ -194,7 +194,7 @@ void         reallocate(size_t amount)
 
 
 ```c++
-T&           last()
+ValueType&   last()
 ```
 <details>
 
@@ -205,7 +205,7 @@ T&           last()
 
 
 ```c++
-T&           first() {
+ValueType&   first() {
 ```
 <details>
 
@@ -216,7 +216,7 @@ T&           first() {
 
 
 ```c++
-Queue<T>&     operator=(const Type &q)
+Type&        operator=(const Type &q)
 ```
 <details>
 
