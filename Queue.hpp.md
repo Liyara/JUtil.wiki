@@ -267,3 +267,26 @@ constexpr bool operator!=(const Type &other) const
 <b>Return</b>: Negation of [operator==(const Type &other) const]
 </details>
 
+Example
+-----
+
+```C++
+#include <Core/jutil.h>
+
+int main() {
+
+    jutil::Queue<int> myQueue;
+    myQueue.insert(5).insert(-10);
+
+    jutil::out << myQueue.find(5) << jutil::endl;
+
+    myQueue.clear();
+    myQueue.insert({7, 7, 9, 14});
+
+    jutil::out << myQueue.find(5) << jutil::endl;
+
+    jutil::out << myQueue << jutil::endl;
+
+    return 0;
+}
+```
