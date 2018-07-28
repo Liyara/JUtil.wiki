@@ -73,7 +73,7 @@ Type&        reserve(size_t c)
 
 
 ```c++
-Type &erase(const size_t &n) JUTIL_OVERRIDE_ {
+Type&        erase(const size_t &n) override
 ```
 <details>
 
@@ -84,7 +84,7 @@ Type &erase(const size_t &n) JUTIL_OVERRIDE_ {
 
 
 ```c++
-Type &erase(X *it) {
+Type&        erase(X *it)
 ```
 <details>
 
@@ -95,7 +95,7 @@ Type &erase(X *it) {
 
 
 ```c++
-Type &insert(const ValueType &value) {
+Type&        insert(const ValueType &value)
 ```
 <details>
 
@@ -106,7 +106,7 @@ Type &insert(const ValueType &value) {
 
 
 ```c++
-Type &insert(const ValueType &value, const size_t &n) JUTIL_OVERRIDE_ {
+Type&        insert(const ValueType &value, const size_t &n) override
 ```
 <details>
 
@@ -117,7 +117,7 @@ Type &insert(const ValueType &value, const size_t &n) JUTIL_OVERRIDE_ {
 
 
 ```c++
-Type &insert(const Queue<U> &q) {
+Type&        insert(const Queue<U> &q)
 ```
 <details>
 
@@ -128,7 +128,7 @@ Type &insert(const Queue<U> &q) {
 
 
 ```c++
-Type &insert(const Queue<U> &q, const size_t &n) {
+Type&        insert(const Queue<U> &q, const size_t &n)
 ```
 <details>
 
@@ -139,7 +139,7 @@ Type &insert(const Queue<U> &q, const size_t &n) {
 
 
 ```c++
-bool find(const ValueType &value, size_t *p = JUTIL_NULLPTR) JUTIL_C_ {
+bool         find(const ValueType &value, size_t *p = nullptr) const
 ```
 <details>
 
@@ -150,7 +150,7 @@ bool find(const ValueType &value, size_t *p = JUTIL_NULLPTR) JUTIL_C_ {
 
 
 ```c++
-Queue<size_t> findAll(const ValueType &value) JUTIL_C_ {
+Queue<size_t> findAll(const ValueType &value) const
 ```
 <details>
 
@@ -161,7 +161,7 @@ Queue<size_t> findAll(const ValueType &value) JUTIL_C_ {
 
 
 ```c++
-Queue<T> reverse() JUTIL_C_ {
+Queue<T>     reverse() const
 ```
 <details>
 
@@ -172,7 +172,7 @@ Queue<T> reverse() JUTIL_C_ {
 
 
 ```c++
-Type &clear() {
+Type&        clear()
 ```
 <details>
 
@@ -183,7 +183,7 @@ Type &clear() {
 
 
 ```c++
-void reallocate(size_t amount) {
+void         reallocate(size_t amount)
 ```
 <details>
 
@@ -194,7 +194,7 @@ void reallocate(size_t amount) {
 
 
 ```c++
-T &last() {
+T&           last()
 ```
 <details>
 
@@ -205,7 +205,7 @@ T &last() {
 
 
 ```c++
-T &first() {
+T&           first() {
 ```
 <details>
 
@@ -216,7 +216,7 @@ T &first() {
 
 
 ```c++
-Queue<T> &operator=(const Type &q) {
+Queue<T>&     operator=(const Type &q)
 ```
 <details>
 
@@ -227,7 +227,7 @@ Queue<T> &operator=(const Type &q) {
 
 
 ```c++
-ValueType &operator[](const size_t &n) JUTIL_OVERRIDE_ {
+ValueType&   operator[](const size_t &n) override
 ```
 <details>
 
@@ -238,7 +238,7 @@ ValueType &operator[](const size_t &n) JUTIL_OVERRIDE_ {
 
 
 ```c++
-const ValueType &operator[](const size_t &n) JUTIL_CO_ {
+const ValueType& operator[](const size_t &n) const override
 ```
 <details>
 
@@ -249,7 +249,7 @@ const ValueType &operator[](const size_t &n) JUTIL_CO_ {
 
 
 ```c++
-const bool operator==(const Type &other) JUTIL_C_ {
+const bool   operator==(const Type &other) const
 ```
 <details>
 
@@ -260,7 +260,7 @@ const bool operator==(const Type &other) JUTIL_C_ {
 
 
 ```c++
-JUTIL_CX_ bool operator !=(const Type &other) JUTIL_C_ {
+constexpr bool operator!=(const Type &other) const
 ```
 <details>
 
@@ -271,7 +271,7 @@ JUTIL_CX_ bool operator !=(const Type &other) JUTIL_C_ {
 
 
 ```c++
-void free() JUTIL_OVERRIDE_ {
+void         free() override
 ```
 <details>
 
