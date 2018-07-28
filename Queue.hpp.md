@@ -149,7 +149,7 @@ Inserts all of the elements of (q) starting at index (n).<br />
 bool         find(const ValueType &value, size_t *p = nullptr) const
 ```
 <details>
-<b>Return</b>: whether or not any elements match the value of (value).
+<b>Return</b>: whether or not any elements match the value of (value).<br />
 If (p) is set, the location pointed to will be set as the index where (value) was found.
 </details>
 
