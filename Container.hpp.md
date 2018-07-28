@@ -28,7 +28,7 @@ DerivedType&        insert(const ValueType&, const KeyType&)
 ```
 
 ```C++
-ValueType&          operator[](const KeyType&)                                             const-overload also available.  
+ValueType&          operator[](const KeyType&)
 ```
 
 ```C++
@@ -44,11 +44,11 @@ const bool          empty() const
 ```
 
 ```C++
-DerivedIterator     begin()                                                                const-overload also available.  
+DerivedIterator     begin()
 ```
 
 ```C++
-DerivedIterator     end()                                                                  const-overload also available.  
+DerivedIterator     end()
 ```
   
   
