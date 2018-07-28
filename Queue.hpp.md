@@ -58,3 +58,225 @@ Constructs the queue with one value (v) in the memory block.
 Constructs the queue with (num) number of elements in the memeory block, all with the value (v).
 </details>
 
+Methods
+-----
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
+
+```c++
+
+```
+<details>
+
+</details>
+
+<br />
+<br />
+
