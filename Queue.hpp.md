@@ -10,7 +10,7 @@ Types
 
 **BaseType**: The inherited form of [ContiguousContainer](https://github.com/Liyara/JUtil/wiki/ContiguousContainer.hpp).  
 
-**ValueType**: The type of keys stored in the container.  
+**ValueType**: The type of values stored in the container.  
 
 **Iterator**: A pointer to a ValueType.  
 
