@@ -1,8 +1,7 @@
 JUtil
 =====
 
-*   Container
-    ---------
+*   <details><summary>Container</summary>
     
     *   Container
     *   ContiguousContainer
@@ -10,10 +9,9 @@ JUtil
     *   Queue
     *   List
     *   Map
-    
+    </details>
   
-*   Core
-    ----
+*   <details><summary>Core</summary>
     
     *   jutil
     *   Macro
@@ -31,14 +29,14 @@ JUtil
     *   Thread
     *   Timer
     *   Tuple
+    </details>
   
-*   IO
-    --
+*   <details><summary>IO</summary>
     
     *   IO
+    </details>
   
-*   Traits
-    ------
+*   <details><summary>Traits</summary>
     
     *   TypeManipulators
     *   Validator
@@ -56,3 +54,4 @@ JUtil
     *   IsArray
     *   IsFloatingPoint
     *   IsInteger
+    </details>
