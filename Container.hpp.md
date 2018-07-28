@@ -55,3 +55,32 @@ DerivedIterator     end()
 ```C++
 DerivedType&        clear()
 ```
+
+class Iterator
+===============
+
+Iterator is an abstract class which acts as a base to all container iterators in JUtil.
+
+Types
+-----
+**DerivedType**: The iterator type which inherits this class.
+
+Methods
+-----
+All of the follow methods are pure virtual; they have no functionality in this class.
+
+```C++
+DerivedType&        operator++()
+```
+
+```C++
+DerivedType&        operator--()
+```
+
+```C++
+DerivedType         operator+(size_t) const
+```
+
+```C++
+DerivedType         operator-(size_t) const
+```
