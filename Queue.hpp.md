@@ -62,7 +62,7 @@ Methods
 -----
 
 ```c++
-
+Type&        reserve(size_t c)
 ```
 <details>
 
@@ -73,7 +73,7 @@ Methods
 
 
 ```c++
-
+Type &erase(const size_t &n) JUTIL_OVERRIDE_ {
 ```
 <details>
 
@@ -84,7 +84,7 @@ Methods
 
 
 ```c++
-
+Type &erase(X *it) {
 ```
 <details>
 
@@ -95,7 +95,7 @@ Methods
 
 
 ```c++
-
+Type &insert(const ValueType &value) {
 ```
 <details>
 
@@ -106,7 +106,7 @@ Methods
 
 
 ```c++
-
+Type &insert(const ValueType &value, const size_t &n) JUTIL_OVERRIDE_ {
 ```
 <details>
 
@@ -117,7 +117,7 @@ Methods
 
 
 ```c++
-
+Type &insert(const Queue<U> &q) {
 ```
 <details>
 
@@ -128,7 +128,7 @@ Methods
 
 
 ```c++
-
+Type &insert(const Queue<U> &q, const size_t &n) {
 ```
 <details>
 
@@ -139,7 +139,7 @@ Methods
 
 
 ```c++
-
+bool find(const ValueType &value, size_t *p = JUTIL_NULLPTR) JUTIL_C_ {
 ```
 <details>
 
@@ -150,7 +150,7 @@ Methods
 
 
 ```c++
-
+Queue<size_t> findAll(const ValueType &value) JUTIL_C_ {
 ```
 <details>
 
@@ -161,7 +161,7 @@ Methods
 
 
 ```c++
-
+Queue<T> reverse() JUTIL_C_ {
 ```
 <details>
 
@@ -172,7 +172,7 @@ Methods
 
 
 ```c++
-
+Type &clear() {
 ```
 <details>
 
@@ -183,7 +183,7 @@ Methods
 
 
 ```c++
-
+void reallocate(size_t amount) {
 ```
 <details>
 
@@ -194,7 +194,7 @@ Methods
 
 
 ```c++
-
+T &last() {
 ```
 <details>
 
@@ -205,7 +205,7 @@ Methods
 
 
 ```c++
-
+T &first() {
 ```
 <details>
 
@@ -216,7 +216,7 @@ Methods
 
 
 ```c++
-
+Queue<T> &operator=(const Type &q) {
 ```
 <details>
 
@@ -227,7 +227,7 @@ Methods
 
 
 ```c++
-
+ValueType &operator[](const size_t &n) JUTIL_OVERRIDE_ {
 ```
 <details>
 
@@ -238,7 +238,7 @@ Methods
 
 
 ```c++
-
+const ValueType &operator[](const size_t &n) JUTIL_CO_ {
 ```
 <details>
 
@@ -249,7 +249,7 @@ Methods
 
 
 ```c++
-
+const bool operator==(const Type &other) JUTIL_C_ {
 ```
 <details>
 
@@ -260,7 +260,7 @@ Methods
 
 
 ```c++
-
+JUTIL_CX_ bool operator !=(const Type &other) JUTIL_C_ {
 ```
 <details>
 
@@ -271,7 +271,7 @@ Methods
 
 
 ```c++
-
+void free() JUTIL_OVERRIDE_ {
 ```
 <details>
 
