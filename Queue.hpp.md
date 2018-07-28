@@ -290,3 +290,10 @@ int main() {
     return 0;
 }
 ```
+<br />
+***Output***
+```
+True
+False
+{7, 7, 9, 14}
+```
