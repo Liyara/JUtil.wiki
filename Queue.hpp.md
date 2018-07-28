@@ -291,7 +291,7 @@ int main() {
 }
 ```
 <br />
-***Output***
+**Output**<br />
 ```
 True
 False
