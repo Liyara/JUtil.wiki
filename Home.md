@@ -7,4 +7,4 @@ Because it JUtil's main purpose is to supersede the standard C++ library, the tw
 
 In it's ideal state, JUtil is compatible with ALL versions of C++, though with varying levels of functionality. It should also be fully compatible with Windows and Linux. macOS support is not yet planned, though if you wish to make a port of JUtil to macOS, please contact https://github.com/Liyara.
 
-This wiki is also still under construction, but it is intended to give readers a full understanding of all of JUtil's functionality. User the sidebar to navigate to any part of JUtil to see explanations of those modules and examples of their uses.
+This wiki is also still under construction, but it is intended to give readers a full understanding of all of JUtil's functionality. Use the sidebar to navigate to any part of JUtil to see explanations of those modules and examples of their uses.
