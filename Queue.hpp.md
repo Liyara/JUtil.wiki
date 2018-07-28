@@ -65,7 +65,8 @@ Methods
 Type&        reserve(size_t c)
 ```
 <details>
-
+Reserve enough memory for (c) number of elements. Will not downsize.<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -76,7 +77,8 @@ Type&        reserve(size_t c)
 Type&        erase(const size_t &n) override
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -87,7 +89,8 @@ Type&        erase(const size_t &n) override
 Type&        erase(X *it)
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -98,7 +101,8 @@ Type&        erase(X *it)
 Type&        insert(const ValueType &value)
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -109,7 +113,8 @@ Type&        insert(const ValueType &value)
 Type&        insert(const ValueType &value, const size_t &n) override
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -120,7 +125,8 @@ Type&        insert(const ValueType &value, const size_t &n) override
 Type&        insert(const Queue<U> &q)
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -131,7 +137,8 @@ Type&        insert(const Queue<U> &q)
 Type&        insert(const Queue<U> &q, const size_t &n)
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -175,7 +182,8 @@ Type         reverse() const
 Type&        clear()
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
@@ -219,7 +227,8 @@ ValueType&   first() {
 Type&        operator=(const Type &q)
 ```
 <details>
-
+<br />
+<b>Return</b>: A reference to the calling objects.
 </details>
 
 <br />
