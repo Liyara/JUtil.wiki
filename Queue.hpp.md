@@ -291,8 +291,9 @@ int main() {
 }
 ```
 <br />
-**Output**<br />
-```
+<br />
+
+```C++
 True
 False
 {7, 7, 9, 14}
