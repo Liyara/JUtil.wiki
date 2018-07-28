@@ -77,7 +77,7 @@ Reserve enough memory for (c) number of elements. Will not downsize.<br />
 Type&        erase(const size_t &n) override
 ```
 <details>
-<br />
+Remove the element at index (n). Does not shrink the allocated space.<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -89,7 +89,7 @@ Type&        erase(const size_t &n) override
 Type&        erase(X *it)
 ```
 <details>
-<br />
+Remove the element ponted at by (it), if it is in the queue. Does not shrink the allocated space.<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -101,7 +101,7 @@ Type&        erase(X *it)
 Type&        insert(const ValueType &value)
 ```
 <details>
-<br />
+Inserts an element at the end of the queue is the value (value).<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -113,7 +113,7 @@ Type&        insert(const ValueType &value)
 Type&        insert(const ValueType &value, const size_t &n) override
 ```
 <details>
-<br />
+Inserts an element at index (n) with the value (value).<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -122,10 +122,10 @@ Type&        insert(const ValueType &value, const size_t &n) override
 
 
 ```c++
-Type&        insert(const Queue<U> &q)
+Type&        insert(const Queue &q)
 ```
 <details>
-<br />
+Inserts all of the elements of (q).<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -137,7 +137,7 @@ Type&        insert(const Queue<U> &q)
 Type&        insert(const Queue<U> &q, const size_t &n)
 ```
 <details>
-<br />
+Inserts all of the elements of (q) starting at index (n).<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -149,7 +149,8 @@ Type&        insert(const Queue<U> &q, const size_t &n)
 bool         find(const ValueType &value, size_t *p = nullptr) const
 ```
 <details>
-
+<b>Return</b>: whether or not any elements match the value of (value).
+If (p) is set, the location pointed to will be set as the index where (value) was found.
 </details>
 
 <br />
@@ -160,7 +161,7 @@ bool         find(const ValueType &value, size_t *p = nullptr) const
 Queue<size_t> findAll(const ValueType &value) const
 ```
 <details>
-
+<b>Return</b>: A queue containing all indices where elements with the value (value) were found.
 </details>
 
 <br />
@@ -171,7 +172,7 @@ Queue<size_t> findAll(const ValueType &value) const
 Type         reverse() const
 ```
 <details>
-
+<b>Return</b>: A queue identical to this queue but with all of its values in reverse order.
 </details>
 
 <br />
@@ -182,7 +183,7 @@ Type         reverse() const
 Type&        clear()
 ```
 <details>
-<br />
+Destroy all elements and reallocate all reserved memory. Zero-fills all data.<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -194,7 +195,7 @@ Type&        clear()
 void         reallocate(size_t amount)
 ```
 <details>
-
+Forcibly change the number of elements allocated to (amount).
 </details>
 
 <br />
@@ -205,7 +206,7 @@ void         reallocate(size_t amount)
 ValueType&   last()
 ```
 <details>
-
+<b>Return</b>: A reference to the last element.
 </details>
 
 <br />
@@ -216,7 +217,7 @@ ValueType&   last()
 ValueType&   first() {
 ```
 <details>
-
+<b>Return</b>: A reference to the first element.
 </details>
 
 <br />
@@ -227,7 +228,7 @@ ValueType&   first() {
 Type&        operator=(const Type &q)
 ```
 <details>
-<br />
+Assignment operator. deallocates the currently held memory block and inserts copies of each elements of (q).<br />
 <b>Return</b>: A reference to the calling objects.
 </details>
 
@@ -239,18 +240,8 @@ Type&        operator=(const Type &q)
 ValueType&   operator[](const size_t &n) override
 ```
 <details>
-
-</details>
-
-<br />
-<br />
-
-
-```c++
-const ValueType& operator[](const size_t &n) const override
-```
-<details>
-
+Bracket operator.<br />
+<b>Return</b>: A reference to the element at index (n).
 </details>
 
 <br />
@@ -261,7 +252,8 @@ const ValueType& operator[](const size_t &n) const override
 const bool   operator==(const Type &other) const
 ```
 <details>
-
+Comparison operator.<br />
+<b>Return</b>: Whether or not all elements of (other) are equal to the elements of this queue at each corresponding index.
 </details>
 
 <br />
@@ -272,20 +264,6 @@ const bool   operator==(const Type &other) const
 constexpr bool operator!=(const Type &other) const
 ```
 <details>
-
+<b>Return</b>: Negation of [operator==(const Type &other) const]
 </details>
-
-<br />
-<br />
-
-
-```c++
-void         free() override
-```
-<details>
-
-</details>
-
-<br />
-<br />
 
