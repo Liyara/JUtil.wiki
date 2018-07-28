@@ -19,7 +19,6 @@ JUtil
     *   [size_t](https://github.com/Liyara/JUtil/wiki/size_t.h)
     *   [limits](https://github.com/Liyara/JUtil/wiki/limits.hpp)
     *   [version](https://github.com/Liyara/JUtil/wiki/version.h)
-      
     *   [Error](https://github.com/Liyara/JUtil/wiki/Error.h)
     *   [NonCopyable](https://github.com/Liyara/JUtil/wiki/NonCopyable.h)
     *   [Pair](https://github.com/Liyara/JUtil/wiki/Pair.hpp)
