@@ -2,7 +2,7 @@
 
 **Inherits**: [Container](https://github.com/Liyara/JUtil/wiki/Container.hpp)  
 
-NonContiguousContainer is an abstract class which acts as the base for all memory-non-contiguous containers in JUtil. These containers have a key-value (associative) design pattern. Values are stored using a linked-list style node class (see: [class Node](#class Node)).
+NonContiguousContainer is an abstract class which acts as the base for all memory-non-contiguous containers in JUtil. These containers have a key-value (associative) design pattern. Values are stored using a linked-list style node class (see: [class Node](#class-__NonContiguousContainerInternalNode)).
 
 Types
 -----
@@ -126,3 +126,6 @@ Iterator            end() override
 
 <br />
 <br />
+
+# class __NonContiguousContainerInternalNode
+
