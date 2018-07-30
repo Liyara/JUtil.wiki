@@ -36,7 +36,7 @@ Methods
 const size_t        size() const override
 ```
 <details>
-**Return**: the number of nodes linked in the container.
+<b>Return</b> the number of nodes linked in the container.
 </details>
 
 <br />
@@ -46,7 +46,7 @@ const size_t        size() const override
 const bool          empty() const override
 ```
 <details>
-**Return**: True if the number of elements in the container is zero. False otherwise.
+<b>Return</b> True if the number of elements in the container is zero. False otherwise.
 </details>
 
 <br />
@@ -57,7 +57,7 @@ DerivedType&        insert(const ValueType &value, const KeyType &key) override
 ```
 <details>
 Link a node to the container with the given key (key) and value (value).<br />
-**Return**: A reference to the calling object.
+<b>Return</b> A reference to the calling object.
 </details>
 
 <br />
@@ -68,7 +68,7 @@ ValueType&          operator[](const KeyType &key) override
 ```
 <details>
 Searches the container for a node with a matching key to (key).<br />
-**Return**: A reference to the value of the resulting node.
+<b>Return</b> A reference to the value of the resulting node.
 </details>
 
 <br />
@@ -79,7 +79,7 @@ DerivedType&        erase(const KeyType &key) override
 ```
 <details>
 Removes the node from the container with a key matching (key).<br />
-**Return**: A reference to the calling object.
+<b>Return</b> A reference to the calling object.
 </details>
 
 <br />
@@ -90,7 +90,7 @@ DerivedType&        fillArray(ValueType arr[]) const
 ```
 <details>
 Fill the array (arr) with the values from nodes in the container.<br />
-**Return**: A reference to the calling object.
+<b>Return</b> A reference to the calling object.
 </details>
 
 <br />
@@ -101,7 +101,7 @@ DerivedType&        clear() override
 ```
 <details>
 Destroys all nodes in the container.<br />
-**Return**: A reference to the calling object.
+<b>Return</b> A reference to the calling object.
 </details>
 
 <br />
@@ -111,7 +111,7 @@ Destroys all nodes in the container.<br />
 Iterator            begin() override
 ```
 <details>
-**Return**: An iterator to the first node in the container.
+<b>Return</b> An iterator to the first node in the container.
 </details>
 
 <br />
@@ -121,7 +121,7 @@ Iterator            begin() override
 Iterator            end() override
 ```
 <details>
-**Return**: An iterator to the last node in the container.
+<b>Return</b> An iterator to the last node in the container.
 </details>
 
 <br />
