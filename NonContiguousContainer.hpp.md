@@ -129,3 +129,112 @@ Iterator            end() override
 
 # class __NonContiguousContainerInternalNode
 
+Serves as the nodes for NonContiguousContainer.
+
+Types
+-----
+**ContainerType**: The particular form of NonContiguousContainer this node belongs to.  
+
+**Type**: The current form of Node.  
+
+**KeyType**: The type of the key stored by this node.  
+
+**ValueType**: The type of value stored by this node.  
+
+Constructors
+-----
+```C++
+constexpr __NonContiguousContainerInternalNode(ContainerType * const c, Type *p, Type *n, const ValueType &v, const KeyType &k, unsigned char &&f  = 0x00) noexcept
+```
+<details>
+Construct a Node.<br />
+c: a pointer to the container which this node is linked to.<br />
+p: A pointer to the previous node in the container. NULL if this node is at the beginning of the container.<br />
+n: A pointer to the next node in the container. NULL if this node is at the end of the container.<br />
+v: The value to be stored in this node.<br />
+k: The key of this node.<br />
+f: Flags for the node. Determines if the node is the end node.
+</details>
+
+# class __NonContiguousContainerInternalIterator
+
+The iterator type used by NonContiguousContainer.
+
+Types
+-----
+**DerivedType**: The iterator inheriting this class.  
+
+**Type**: The current form iterator.
+
+Constructors
+-----
+
+```C++
+__NonContiguousContainerInternalIterator()
+```
+<details>
+Default constructor. NULL element.
+</details>
+
+```C++
+__NonContiguousContainerInternalIterator(Node *n)
+```
+<details>
+Constructs an iterator with it's element as (n).
+</details>
+
+```C++
+__NonContiguousContainerInternalIterator(const Type &it)
+```
+<details>
+Copy constructor. Copies the element pointer.
+</details>
+
+Methods
+-----
+
+```C++
+DerivedType&        operator++() override
+```
+<details>
+Increment operator. Changes the referenced element to the next node in the container. Reallocates the current elements memory if it has been removed from the container.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+```C++
+DerivedType&        operator--() override
+```
+<details>
+Decrement operator. Changes the referenced element to the previous node in the container. Reallocates the current elements memory if it has been removed from the container.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+```C++
+DerivedType&        operator+(size_t s) const override
+```
+<details>
+Increments (s) number of times.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+```C++
+DerivedType&        operator-(size_t s) const override
+```
+<details>
+Decrements (s) number of times.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+```C++
+bool                operator==(const Type &i) const override
+```
+<details>
+Comparison operator. Tests if both iterators point at the same node.
+</details>
+
+```C++
+bool                operator!=(const Type &i) const override
+```
+<details>
+Negation of the comparison operator.
+</details>
