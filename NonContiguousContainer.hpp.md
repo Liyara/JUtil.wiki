@@ -176,6 +176,9 @@ __NonContiguousContainerInternalIterator()
 Default constructor. NULL element.
 </details>
 
+<br />
+<br />
+
 ```C++
 __NonContiguousContainerInternalIterator(Node *n)
 ```
@@ -183,12 +186,19 @@ __NonContiguousContainerInternalIterator(Node *n)
 Constructs an iterator with it's element as (n).
 </details>
 
+<br />
+<br />
+
 ```C++
 __NonContiguousContainerInternalIterator(const Type &it)
 ```
 <details>
 Copy constructor. Copies the element pointer.
 </details>
+
+<br />
+<br />
+
 
 Methods
 -----
@@ -201,6 +211,10 @@ Increment operator. Changes the referenced element to the next node in the conta
 <b>Return</b>: A reference to the calling object.
 </details>
 
+<br />
+<br />
+
+
 ```C++
 DerivedType&        operator--() override
 ```
@@ -208,6 +222,10 @@ DerivedType&        operator--() override
 Decrement operator. Changes the referenced element to the previous node in the container. Reallocates the current elements memory if it has been removed from the container.<br />
 <b>Return</b>: A reference to the calling object.
 </details>
+
+<br />
+<br />
+
 
 ```C++
 DerivedType&        operator+(size_t s) const override
@@ -217,6 +235,10 @@ Increments (s) number of times.<br />
 <b>Return</b>: A reference to the calling object.
 </details>
 
+<br />
+<br />
+
+
 ```C++
 DerivedType&        operator-(size_t s) const override
 ```
@@ -225,12 +247,20 @@ Decrements (s) number of times.<br />
 <b>Return</b>: A reference to the calling object.
 </details>
 
+<br />
+<br />
+
+
 ```C++
 bool                operator==(const Type &i) const override
 ```
 <details>
 Comparison operator. Tests if both iterators point at the same node.
 </details>
+
+<br />
+<br />
+
 
 ```C++
 bool                operator!=(const Type &i) const override
