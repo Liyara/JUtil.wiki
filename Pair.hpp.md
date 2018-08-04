@@ -68,3 +68,15 @@ bool          operator!=(const Type &p) const
 <br />
 <br />
 
+
+```C++
+Type&         clear() noexcept
+```
+<details>
+Sets both stored values to their default values; undefined for custom types which have no default constructor.
+<b>Return</b>: A reference to the calling object.
+</details>
+
+<br />
+<br />
+
