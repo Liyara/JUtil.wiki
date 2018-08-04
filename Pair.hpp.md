@@ -73,7 +73,7 @@ bool          operator!=(const Type &p) const
 Type&         clear() noexcept
 ```
 <details>
-Sets both stored values to their default values; undefined for custom types which have no default constructor.
+Sets both stored values to their default values; undefined for custom types which have no default constructor.<br />
 <b>Return</b>: A reference to the calling object.
 </details>
 
