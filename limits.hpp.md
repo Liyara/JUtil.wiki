@@ -7,7 +7,7 @@ Functions
 T        upperLimit<typename T>()
 ```
 <details>
-<b>Return</b>: The maximum value of the type <T>.
+<b>Return</b>: The maximum value of the type <(T)>.
 </details>
 
 <br />
@@ -18,7 +18,7 @@ T        upperLimit<typename T>()
 T        lowerLimit<typename T>()
 ```
 <details>
-<b>Return</b>: The minimum value of the type <T>.
+<b>Return</b>: The minimum value of the type <(T)>.
 </details>
 
 <br />
