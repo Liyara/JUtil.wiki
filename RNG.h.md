@@ -41,7 +41,7 @@ Copy constructor. Copies (r)'s floor and ceiling values as well as the algorithm
 Methods
 -----
 
-``C++
+```C++
 void        get<typename T>(T *v)
 ```
 <details>
@@ -52,7 +52,7 @@ Generates a random number and writes the result to (v).
 <br />
 
 
-``C++
+```C++
 T           get<typename T>()
 ```
 <details>
@@ -63,7 +63,7 @@ T           get<typename T>()
 <br />
 
 
-``C++
+```C++
 void        setFloor(long double f)
 ```
 <details>
@@ -74,7 +74,7 @@ Sets the floor (minimum) value of numbers to be generated.
 <br />
 
 
-``C++
+```C++
 void        setCeiling(long double c)
 ```
 <details>
