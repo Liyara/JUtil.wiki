@@ -20,8 +20,18 @@ Types
 ```float```  
 
 Constructors
-
 -----
+
+```c++
+                String() noexcept
+```
+<details>
+Default constructor. The string is blank, and comparison to "" should be true.
+</details>
+
+<br />
+<br />
+
 ```c++
 explicit        String(Primitive value) noexcept
 ```
@@ -31,4 +41,66 @@ Construct a string containing the string representation of the given Primitive (
 
 <br />
 <br />
+
+```c++
+                String(const char &c[length])
+```
+<details>
+Construct a string from an array of characters; As Strings do not null terminate, any null termination characters will be excluded.
+</details>
+
+<br />
+<br />
+
+```c++
+explicit        String(const char *c, size_t length = 0)
+```
+<details>
+Construct a string from a char pointer, with size (length).
+</details>
+
+<br />
+<br />
+
+```c++
+                String(const Queue<char> &q)
+```
+<details>
+Construct a string from a queue of characters.
+</details>
+
+<br />
+<br />
+
+```c++
+                String(const String &str)
+```
+<details>
+Copy constructor. Allocates space for all of (str)'s characters and inserts copies of them.
+</details>
+
+<br />
+<br />
+
+Methods
+-----
+
+```c++
+String         substr(int start, int end) const noexcept
+String         substr(int start) const noexcept
+```
+<details>
+Retrieve a segment of the string.  
+If the overload with only one argument is called, the returned string will be the string after and including the character at index (start).  
+If the overload with two arguments is called, the returned string will be the string starting at index (start) and ending at index (end).  
+Negative inputs are supported. Negative input will be treated as referencing indices from the back. For example, <b>-1</b> would be the same as <b>size() - 1</b> and so forth.
+</details>
+
+<br />
+<br />
+
+
+
+
+
 
