@@ -90,10 +90,96 @@ String         substr(int start, int end) const noexcept
 String         substr(int start) const noexcept
 ```
 <details>
-Retrieve a segment of the string.  
-If the overload with only one argument is called, the returned string will be the string after and including the character at index (start).  
-If the overload with two arguments is called, the returned string will be the string starting at index (start) and ending at index (end).  
+Retrieve a segment of the string.  <br />
+<br />
+If the overload with only one argument is called, the returned string will be the string after and including the character at index (start).  <br />
+<br />
+If the overload with two arguments is called, the returned string will be the string starting at index (start) and ending at index (end).  <br />
+<br />
 Negative inputs are supported. Negative input will be treated as referencing indices from the back. For example, <b>-1</b> would be the same as <b>size() - 1</b> and so forth.
+</details>
+
+<br />
+<br />
+
+```c++
+String&        ltrim()
+```
+<details>
+Trim any whitespace from the left side of the string.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+<br />
+<br />
+
+```c++
+String&        rtrim()
+```
+<details>
+Trim any whitespace from the right side of the string.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+<br />
+<br />
+
+```c++
+String&         trim()
+```
+<details>
+Trim any whitespace from both sides of the string.<br />
+<b>Return</b>: A reference to the calling object.
+</details>
+
+<br />
+<br />
+
+```c++
+String          upperCase() const noexcept
+```
+<details>
+<b>Return</b>: A string the same as the calling string but with all characters converted to their upper-case equivalents.
+</details>
+
+<br />
+<br />
+
+```c++
+String          lowerCase() const noexcept
+```
+<details>
+<b>Return</b>: A string the same as the calling string but with all characters converted to their lower-case equivalents.
+</details>
+
+<br />
+<br />
+
+```c++
+String          toggleCase() const noexcept
+```
+<details>
+<b>Return</b>: A string the same as the calling string but with all of its character's case's toggled. (i.e.) lower-case characters become upper-case and upper-case characters become lower-case.)
+</details>
+
+<br />
+<br />
+
+```c++
+void            array(char cArr[]) const noexcept
+```
+<details>
+Writes all characters to the given char array (cArr). Null terminates the array as well.
+</details>
+
+<br />
+<br />
+
+```c++
+explicit        operator Primitive() const noexcept
+```
+<details>
+Cast operator for all primitive types.
 </details>
 
 <br />
